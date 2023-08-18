@@ -1,0 +1,10 @@
+# Documentation
+
+* https://www.rabbitmq.com/monitoring.html
+* https://www.rabbitmq.com/prometheus.html
+* https://grafana.com/rabbitmq
+** https://grafana.com/grafana/dashboards/10991-rabbitmq-overview/
+
+# Docker image
+
+* https://hub.docker.com/_/rabbitmq
